@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مشتری‌یار | سی‌آرام فارسی برای کسب‌وکارهای ایرانی</title>
+  <meta name="description" content="سی‌آرام ساده و قدرتمند برای مدیریت مشتریان، فروش و حمایت. مناسب بازار ایران.">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#fff;--text:#111;--muted:#666;--border:#e5e5e5;--accent:#000;--card:#fafafa}
+    [data-theme="dark"]{--bg:#0a0a0a;--text:#f5f5f5;--muted:#aaa;--border:#222;--accent:#fff;--card:#111}
+    *{box-sizing:border-box;margin:0;padding:0}body{font-family:'Vazirmatn',sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+    .container{max-width:1100px;margin:0 auto;padding:0 20px}
+    header{border-bottom:1px solid var(--border);padding:20px 0;position:sticky;top:0;background:var(--bg);z-index:100}
+    nav{display:flex;justify-content:space-between;align-items:center}.logo{font-weight:700}.theme-toggle{background:none;border:1px solid var(--border);padding:6px 12px;cursor:pointer;border-radius:4px;color:var(--text)}
+    .hero{padding:100px 0;text-align:center}.hero h1{font-size:3rem;margin-bottom:16px}.hero p{color:var(--muted);max-width:700px;margin:0 auto 28px}
+    .btn{display:inline-block;background:var(--accent);color:var(--bg);padding:14px 32px;text-decoration:none;border-radius:4px;font-weight:500;margin:8px}
+    .btn-outline{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+    section{padding:80px 0;border-top:1px solid var(--border)}h2{text-align:center;margin-bottom:40px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}.card{background:var(--card);border:1px solid var(--border);padding:28px;border-radius:8px}
+    footer{border-top:1px solid var(--border);padding:40px 0;text-align:center;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header><div class="container"><nav><div class="logo">مشتری‌یار</div><button class="theme-toggle" onclick="toggleTheme()">تیره/روشن</button></nav></div></header>
+  <section class="hero"><div class="container"><h1>مدیریت مشتری<br>ساده و فارسی</h1><p>سی‌آرام کامل برای فروش، حمایت و پیگیری مشتریان — مطابق نیازهای کسب‌وکارهای ایرانی.</p><a href="#trial" class="btn">شروع رایگان 14 روزه</a><a href="#features" class="btn btn-outline">ویژگی‌ها</a></div></section>
+  <section id="features"><div class="container"><h2>چرا مشتری‌یار؟</h2><div class="grid"><div class="card"><h3>مدیریت مشتری</h3><p>پروفایل، تاریخچه و پیگیری فروش.</p></div><div class="card"><h3>اتوماسیون</h3><p>پیامک، یادآوری و گزارش خودکار.</p></div><div class="card"><h3>گزارش‌های فارسی</h3><p>نمودارها و خروجی اکسل مطابق ایران.</p></div></div></div></section>
+  <section id="trial" style="text-align:center"><div class="container"><h2>آماده رشد هستید؟</h2><p>بدون نیاز به کارت — 14 روز رایگان.</p><br><a href="mailto:hello@moshtariyar.example" class="btn">شروع آزمایش رایگان</a></div></section>
+  <footer><div class="container">مشتری‌یار © 1405 — سی‌آرام فارسی</div></footer>
+  <script>function toggleTheme(){const h=document.documentElement;const c=h.getAttribute('data-theme')||'light';const n=c==='light'?'dark':'light';h.setAttribute('data-theme',n);localStorage.setItem('theme',n)}const s=localStorage.getItem('theme');if(s)document.documentElement.setAttribute('data-theme',s);</script>
+</body>
+</html>
